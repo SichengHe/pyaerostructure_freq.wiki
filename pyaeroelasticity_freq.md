@@ -1,0 +1,1 @@
+It is a python implementation of time spectral (TS) aeroelasticity (CFD + CSD) in frequency domain. It is based on the TS solver in ADflow (based on SUmb - Stanford University multiblock) MDO scheme. 
